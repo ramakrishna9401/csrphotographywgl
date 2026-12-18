@@ -129,6 +129,14 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
+        <meta
+          name="google-site-verification"
+          content="i2eFMRaxCTKGnJ9XWqAESaYH-qzWqMwIqwkiRHpcaZA"
+        />
+        <meta
+          name="google-site-verification"
+          content="1QoZo-xHmD1FBXxar2Bkv5p25PAwemNRzZ2FGs-_86I"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
